@@ -11,7 +11,6 @@ def total_by_product(df):
     totals = df.groupby("product")["revenue"].sum()
     return totals.sort_values(ascending=False)
 
-
 def best_seller(df):
     return total_by_product(df).idxmax()
 
